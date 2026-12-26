@@ -264,7 +264,7 @@ LLM-From-Scratch-Lab/
   pyproject.toml
   .gitignore
   docs/
-    index.md
+    README.md
     RUTA.md
     00-predecir-el-siguiente-token.md
     01-generacion-y-entropia-cruzada.md
