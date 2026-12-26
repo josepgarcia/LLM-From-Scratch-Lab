@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="324" viewBox="0 0 780 324"
+     role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Efecto de la temperatura sobre dos continuaciones</title>
+  <desc id="descripcion">Con T igual a 1, A recibe el 75 % y B el 25 %. Con T igual a 0.5 se reparten el 90 % y el 10 %. Con T igual a 2 se reparten aproximadamente el 63.4 % y el 36.6 %.</desc>
+  <rect width="780" height="324" rx="14" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="90" y="36" font-size="19" fill="#082b4c" font-weight="bold">Temperatura</text>
+    <text x="458" y="36" font-size="20" fill="#082b4c" font-weight="bold">Probabilidad de cada continuación</text>
+    <path d="M24 52 H756" stroke="#d8e3ea" stroke-width="1.5"/>
+    <text x="90" y="102" font-size="22" fill="#082b4c" font-weight="bold">T = 0.5</text>
+    <rect x="168" y="70" width="580" height="50" rx="0" fill="#ddf5f1"/>
+    <rect x="168" y="70" width="522" height="50" rx="0" fill="#082b4c"/>
+    <text x="429" y="102" font-size="21" fill="#ffffff" font-weight="bold">A · 90 %</text>
+    <text x="719" y="102" font-size="17" fill="#006963" font-weight="bold">B 10 %</text>
+    <text x="90" y="175" font-size="22" fill="#082b4c" font-weight="bold">T = 1</text>
+    <rect x="168" y="143" width="580" height="50" rx="0" fill="#ddf5f1"/>
+    <rect x="168" y="143" width="435" height="50" rx="0" fill="#082b4c"/>
+    <text x="385.5" y="175" font-size="21" fill="#ffffff" font-weight="bold">A · 75 %</text>
+    <text x="675.5" y="175" font-size="20" fill="#006963" font-weight="bold">B · 25 %</text>
+    <text x="90" y="248" font-size="22" fill="#082b4c" font-weight="bold">T = 2</text>
+    <rect x="168" y="216" width="580" height="50" rx="0" fill="#ddf5f1"/>
+    <rect x="168" y="216" width="367.70526580502553" height="50" rx="0" fill="#082b4c"/>
+    <text x="351.85263290251277" y="248" font-size="21" fill="#ffffff" font-weight="bold">A · 63.4 %</text>
+    <text x="641.8526329025128" y="248" font-size="20" fill="#006963" font-weight="bold">B · 36.6 %</text>
+    <text x="458" y="302" font-size="18" fill="#082b4c">A y B son las dos únicas opciones del sorteo.</text>
+  </g>
+</svg>

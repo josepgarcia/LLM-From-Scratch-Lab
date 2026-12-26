@@ -1,0 +1,39 @@
+# Perfil de entrenamiento en DGX Spark para el Experimento A (TinyStories)
+experiment: tinystories
+profile: spark
+language: en
+
+model:
+  architecture: gpt2
+  target_params: 15_000_000
+  vocab_size: 8192
+  context_length: 512
+  n_layers: 6
+  n_heads: 6
+  d_model: 384
+
+tokenizer:
+  type: bpe
+  train_split_only: true
+  vocab_size: 8192
+  special_tokens:
+    - "<|bos|>"
+    - "<|eos|>"
+
+training:
+  seed: 42
+  precision: bf16
+  smoke_steps: 50
+  pilot_tokens: 20_000_000
+  target_tokens: 200_000_000
+  grad_accum_steps: 4
+  use_sdpa: true
+  torch_compile: true
+  fused_adamw: true
+
+sft:
+  enabled: false
+
+export:
+  native_runtime_first: true
+  formats: [safetensors, gguf]

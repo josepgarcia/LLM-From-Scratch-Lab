@@ -1,0 +1,39 @@
+# Perfil ligero ejecutable en portátil/CPU para el Experimento A (TinyStories)
+experiment: tinystories
+profile: cpu-demo
+language: en
+
+model:
+  architecture: gpt2
+  target_params: 1_000_000
+  vocab_size: 4096
+  context_length: 128
+  n_layers: 4
+  n_heads: 4
+  d_model: 128
+
+tokenizer:
+  type: bpe
+  train_split_only: true
+  vocab_size: 4096
+  special_tokens:
+    - "<|bos|>"
+    - "<|eos|>"
+
+training:
+  seed: 42
+  precision: fp32
+  target_tokens: 100_000
+  pilot_tokens: 20_000
+  max_time_minutes: 5
+  grad_accum_steps: 2
+  use_sdpa: true
+  torch_compile: false
+  fused_adamw: false
+
+sft:
+  enabled: false
+
+export:
+  native_runtime_first: true
+  formats: [safetensors]

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="265" viewBox="0 0 780 265"
+     role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">De un carácter a sus bytes UTF-8 y vuelta</title>
+  <desc id="descripcion">La n usa un byte de valor 110. La ñ necesita los bytes 195 y 177. Si una ventana termina en 195, falta el segundo byte para reconstruir la ñ.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#32617a"/>
+    </marker>
+  </defs>
+  <rect width="780" height="265" rx="14" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="97" y="34" font-size="20" fill="#082b4c" font-weight="bold">Carácter</text>
+    <text x="389" y="34" font-size="20" fill="#082b4c" font-weight="bold">IDs de bytes UTF-8</text>
+    <text x="677" y="34" font-size="19" fill="#082b4c" font-weight="bold">Texto recuperado</text>
+    <path d="M24 50 H756" stroke="#d8e3ea" stroke-width="1.5"/>
+    <path d="M151 93 H330" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M445 93 H619" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="44" y="65" width="106" height="56" rx="9" fill="#082b4c" stroke="#082b4c" stroke-width="1.5"/>
+    <text x="97" y="101.84" font-size="26" fill="#ffffff" font-weight="bold">n</text>
+    <rect x="624" y="65" width="106" height="56" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="677" y="101.84" font-size="26" fill="#082b4c" font-weight="bold">n</text>
+    <rect x="333" y="65" width="112" height="56" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="389" y="100.48" font-size="22" fill="#082b4c" font-weight="bold">110</text>
+    <path d="M151 168 H266" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M510 168 H619" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="44" y="140" width="106" height="56" rx="9" fill="#082b4c" stroke="#082b4c" stroke-width="1.5"/>
+    <text x="97" y="176.84" font-size="26" fill="#ffffff" font-weight="bold">ñ</text>
+    <rect x="624" y="140" width="106" height="56" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="677" y="176.84" font-size="26" fill="#082b4c" font-weight="bold">ñ</text>
+    <rect x="269" y="140" width="112" height="56" rx="9" fill="#ddf5f1" stroke="#006963" stroke-width="1.5"/>
+    <text x="325" y="175.48" font-size="22" fill="#006963" font-weight="bold">195</text>
+    <rect x="398" y="140" width="112" height="56" rx="9" fill="#ddf5f1" stroke="#006963" stroke-width="1.5"/>
+    <text x="454" y="175.48" font-size="22" fill="#006963" font-weight="bold">177</text>
+    <path d="M389 130 V210" stroke="#975112" stroke-dasharray="5 4" stroke-width="2.5"/>
+    <text x="389" y="240" font-size="20" fill="#81440e" font-weight="bold">Si la ventana termina aquí, falta el byte 177.</text>
+  </g>
+</svg>

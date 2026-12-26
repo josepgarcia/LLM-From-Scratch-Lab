@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="412" viewBox="0 0 780 412"
+     role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Cálculo de una cabeza de atención causal</title>
+  <desc id="descripcion">La entrada X se proyecta en consultas, claves y valores. Las consultas y las claves determinan las puntuaciones. La máscara causal y softmax producen los pesos A. La salida Z combina los valores V según esos pesos.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#32617a"/>
+    </marker>
+  </defs>
+  <rect width="780" height="412" rx="14" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <path d="M390 62 V101" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M295 38 H137 V101" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M485 38 H643 V101" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M137 157 V203" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M390 157 V203" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M264 261 V345" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M643 157 V330" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M372 359 H516" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="295" y="14" width="190" height="48" rx="9" fill="#082b4c" stroke="#082b4c" stroke-width="1.5"/>
+    <text x="390" y="45.14" font-size="21" fill="#ffffff" font-weight="bold">Entrada X</text>
+    <text x="202" y="89" font-size="18" fill="#32617a">X @ W_q</text>
+    <rect x="28" y="104" width="218" height="53" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="137" y="137.98" font-size="22" fill="#082b4c" font-weight="bold">Consulta Q</text>
+    <text x="455" y="89" font-size="18" fill="#32617a">X @ W_k</text>
+    <rect x="281" y="104" width="218" height="53" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="390" y="137.98" font-size="22" fill="#082b4c" font-weight="bold">Clave K</text>
+    <text x="708" y="89" font-size="18" fill="#32617a">X @ W_v</text>
+    <rect x="534" y="104" width="218" height="53" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="643" y="137.98" font-size="22" fill="#082b4c" font-weight="bold">Valor V</text>
+    <rect x="97" y="206" width="334" height="55" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="264" y="241.32" font-size="23" fill="#082b4c" font-weight="bold">S = (Q @ Kᵀ) / √(d_k)</text>
+    <text x="283" y="297" font-size="19" fill="#006963" font-weight="bold" text-anchor="start">Máscara causal</text>
+    <text x="283" y="323" font-size="19" fill="#006963" font-weight="bold" text-anchor="start">y softmax por fila</text>
+    <rect x="156" y="348" width="216" height="49" rx="9" fill="#ddf5f1" stroke="#006963" stroke-width="1.5"/>
+    <text x="264" y="379.98" font-size="22" fill="#006963" font-weight="bold">Pesos A</text>
+    <rect x="519" y="333" width="248" height="64" rx="9" fill="#082b4c" stroke="#082b4c" stroke-width="1.5"/>
+    <text x="643" y="372.82" font-size="23" fill="#ffffff" font-weight="bold">Z = A @ V</text>
+  </g>
+</svg>

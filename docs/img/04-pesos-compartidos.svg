@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="354" viewBox="0 0 780 354"
+     role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Una sola matriz para la entrada y la salida de MiniGPT</title>
+  <desc id="descripcion">El ID de entrada selecciona una fila de E. Tras añadir la posición, pasar por los bloques y normalizar, el contexto se multiplica por la transpuesta de E para obtener una puntuación por token.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#32617a"/>
+    </marker>
+  </defs>
+  <rect width="780" height="354" rx="14" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <rect x="25" y="34" width="142" height="54" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="96" y="68.48" font-size="22" fill="#082b4c" font-weight="bold">IDs</text>
+    <path d="M167 61 H221" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="224" y="34" width="231" height="54" rx="9" fill="#ddf5f1" stroke="#006963" stroke-width="1.5"/>
+    <text x="339.5" y="68.14" font-size="21" fill="#006963" font-weight="bold">Buscar filas de E</text>
+    <path d="M455 61 H508" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="511" y="34" width="240" height="54" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="631" y="68.14" font-size="21" fill="#082b4c" font-weight="bold">Sumar posición</text>
+    <path d="M631 88 V144" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="511" y="147" width="240" height="60" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="631" y="184.14" font-size="21" fill="#082b4c" font-weight="bold">Bloques y norma</text>
+    <path d="M631 207 V263" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="511" y="266" width="240" height="54" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="631" y="300.14" font-size="21" fill="#082b4c" font-weight="bold">Contexto H</text>
+    <path d="M511 293 H458" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="224" y="266" width="231" height="54" rx="9" fill="#ddf5f1" stroke="#006963" stroke-width="1.5"/>
+    <text x="339.5" y="300.82" font-size="23" fill="#006963" font-weight="bold">H @ Eᵀ</text>
+    <path d="M224 293 H170" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="25" y="266" width="142" height="54" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="96" y="300.48" font-size="22" fill="#082b4c" font-weight="bold">Logits</text>
+    <path d="M340 146 V91" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M340 208 V263" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="180" y="146" width="320" height="62" rx="9" fill="#082b4c"/>
+    <text x="340" y="173" font-size="21" fill="#ffffff" font-weight="bold">Matriz compartida E</text>
+    <text x="340" y="197" font-size="18" fill="#ffffff">8.192 filas × 384 columnas</text>
+    <text x="94" y="117" font-size="19" fill="#082b4c">(B, T)</text>
+    <text x="94" y="248" font-size="19" fill="#082b4c">(B, T, V)</text>
+    <text x="563" y="243" font-size="18" fill="#32617a">(B, T, 384)</text>
+  </g>
+</svg>

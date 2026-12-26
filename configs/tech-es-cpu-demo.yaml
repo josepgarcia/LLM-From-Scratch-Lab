@@ -1,0 +1,55 @@
+# Perfil ligero ejecutable en portátil/CPU para el Experimento C (Tech ES)
+experiment: tech-es
+profile: cpu-demo
+language: es
+
+model:
+  architecture: llama
+  target_params: 2_000_000
+  vocab_size: 4096
+  context_length: 128
+  n_layers: 4
+  n_heads: 4
+  d_model: 128
+
+tokenizer:
+  type: bpe
+  train_split_only: true
+  vocab_size: 4096
+  special_tokens:
+    - "<|bos|>"
+    - "<|eos|>"
+    - "<|system|>"
+    - "<|user|>"
+    - "<|assistant|>"
+    - "<|end_turn|>"
+
+data_mix_tokens:
+  fineweb2_edu_es: 0.40
+  fineweb2_es: 0.25
+  wikipedia_es: 0.15
+  tech_docs: 0.15
+  code: 0.05
+
+training:
+  seed: 42
+  precision: fp32
+  pilot_tokens: 50_000
+  target_tokens: 200_000
+  max_time_minutes: 10
+  grad_accum_steps: 2
+  use_sdpa: true
+  torch_compile: false
+  fused_adamw: false
+
+sft:
+  enabled: true
+  loss_masking: true
+  ignore_index: -100
+  examples_target: 200
+  check_general_fluency_regression: true
+  sandbox_code_eval: true
+
+export:
+  native_runtime_first: true
+  formats: [safetensors]

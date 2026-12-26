@@ -1,0 +1,54 @@
+# Perfil objetivo en DGX Spark para el Experimento C (Tech ES)
+experiment: tech-es
+profile: spark
+language: es
+
+model:
+  architecture: llama
+  target_params: 500_000_000
+  vocab_size: 32768
+  context_length: 2048
+  n_layers: 24
+  n_heads: 16
+  d_model: 1024
+
+tokenizer:
+  type: bpe
+  train_split_only: true
+  vocab_size: 32768
+  special_tokens:
+    - "<|bos|>"
+    - "<|eos|>"
+    - "<|system|>"
+    - "<|user|>"
+    - "<|assistant|>"
+    - "<|end_turn|>"
+
+data_mix_tokens:
+  fineweb2_edu_es: 0.40
+  fineweb2_es: 0.25
+  wikipedia_es: 0.15
+  tech_docs: 0.15
+  code: 0.05
+
+training:
+  seed: 42
+  precision: bf16
+  pilot_tokens: 100_000_000
+  target_tokens: 5_000_000_000
+  grad_accum_steps: 16
+  use_sdpa: true
+  torch_compile: true
+  fused_adamw: true
+
+sft:
+  enabled: true
+  loss_masking: true
+  ignore_index: -100
+  examples_target: 20_000
+  check_general_fluency_regression: true
+  sandbox_code_eval: true
+
+export:
+  native_runtime_first: true
+  formats: [safetensors, gguf, mlx]

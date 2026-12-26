@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="305" viewBox="0 0 780 305"
+     role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">De dos predicciones a la perplejidad de una frase</title>
+  <desc id="descripcion">El modelo asigna 0.20 a gato después de el y 0.75 a duerme después de gato. Las pérdidas son 1.609 y 0.288. Su media es 0.949 y la perplejidad es 2.58.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#32617a"/>
+    </marker>
+  </defs>
+  <rect width="780" height="305" rx="14" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="130" y="33" font-size="19" fill="#082b4c" font-weight="bold">Par observado</text>
+    <text x="420" y="33" font-size="19" fill="#082b4c" font-weight="bold">Pérdida</text>
+    <text x="664" y="33" font-size="19" fill="#082b4c" font-weight="bold">Media</text>
+    <path d="M24 48 H756" stroke="#d8e3ea" stroke-width="1.5"/>
+    <path d="M236 94 H325" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M236 188 H325" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M514 94 H544 V141 H574" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M514 188 H544 V141" fill="none" stroke="#32617a" stroke-width="2.3"/>
+    <path d="M664 174 V228" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="24" y="64" width="212" height="60" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="130" y="101.48" font-size="22" fill="#082b4c" font-weight="bold">el → gato</text>
+    <text x="282" y="81" font-size="18" fill="#006963" font-weight="bold">0.20</text>
+    <rect x="328" y="64" width="186" height="60" rx="9" fill="#ddf5f1" stroke="#006963" stroke-width="1.5"/>
+    <text x="421" y="100.8" font-size="20" fill="#006963" font-weight="bold">−ln(0.20)</text>
+    <text x="421" y="148" font-size="19" fill="#006963" font-weight="bold">≈ 1.609</text>
+    <rect x="24" y="158" width="212" height="60" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="130" y="195.48" font-size="22" fill="#082b4c" font-weight="bold">gato → duerme</text>
+    <text x="282" y="175" font-size="18" fill="#006963" font-weight="bold">0.75</text>
+    <rect x="328" y="158" width="186" height="60" rx="9" fill="#ddf5f1" stroke="#006963" stroke-width="1.5"/>
+    <text x="421" y="194.8" font-size="20" fill="#006963" font-weight="bold">−ln(0.75)</text>
+    <text x="421" y="242" font-size="19" fill="#006963" font-weight="bold">≈ 0.288</text>
+    <rect x="577" y="109" width="174" height="65" rx="9" fill="#082b4c" stroke="#082b4c" stroke-width="1.5"/>
+    <text x="664" y="148.98" font-size="22" fill="#ffffff" font-weight="bold">H ≈ 0.949</text>
+    <text x="701" y="207" font-size="18" fill="#006963" font-weight="bold">exp</text>
+    <rect x="550" y="231" width="211" height="52" rx="9" fill="#ddf5f1" stroke="#006963" stroke-width="1.5"/>
+    <text x="655.5" y="263.8" font-size="20" fill="#006963" font-weight="bold">Perplejidad ≈ 2.58</text>
+  </g>
+</svg>

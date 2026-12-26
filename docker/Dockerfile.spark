@@ -1,0 +1,20 @@
+# Entorno reproducible para NVIDIA DGX Spark (GB10, aarch64, CUDA + PyTorch).
+# Fija BASE_IMAGE al tag NGC exacto validado en tu DGX OS tras comprobar nvidia-smi y check_env.py.
+ARG BASE_IMAGE=nvcr.io/nvidia/pytorch:25.02-py3
+FROM ${BASE_IMAGE}
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/workspace/src \
+    HF_HUB_DISABLE_TELEMETRY=1 \
+    DO_NOT_TRACK=1
+
+WORKDIR /workspace
+
+# Instalamos solo utilidades ligeras sin tocar el PyTorch/CUDA compilado por NVIDIA.
+RUN pip install --no-cache-dir \
+      pyyaml==6.0.2 \
+      pytest==8.3.5 \
+      tokenizers==0.21.0
+
+CMD ["/bin/bash"]

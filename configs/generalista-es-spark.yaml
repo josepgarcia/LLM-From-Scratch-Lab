@@ -1,0 +1,51 @@
+# Perfil de entrenamiento en DGX Spark para el Experimento B (Generalista ES)
+experiment: generalista-es
+profile: spark
+language: es
+
+model:
+  architecture: llama
+  target_params: 100_000_000
+  vocab_size: 16384
+  context_length: 1024
+  n_layers: 12
+  n_heads: 12
+  d_model: 768
+
+tokenizer:
+  type: bpe
+  train_split_only: true
+  vocab_size: 16384
+  special_tokens:
+    - "<|bos|>"
+    - "<|eos|>"
+    - "<|system|>"
+    - "<|user|>"
+    - "<|assistant|>"
+    - "<|end_turn|>"
+
+data_mix_tokens:
+  fineweb2_es: 0.50
+  fineweb2_edu_es: 0.35
+  wikipedia_es: 0.15
+
+training:
+  seed: 42
+  precision: bf16
+  pilot_tokens: 50_000_000
+  target_tokens: 1_500_000_000
+  grad_accum_steps: 8
+  use_sdpa: true
+  torch_compile: true
+  fused_adamw: true
+
+sft:
+  enabled: true
+  loss_masking: true
+  ignore_index: -100
+  examples_target: 15_000
+  check_general_fluency_regression: true
+
+export:
+  native_runtime_first: true
+  formats: [safetensors, gguf, mlx]

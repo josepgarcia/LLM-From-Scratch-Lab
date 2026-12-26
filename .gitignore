@@ -1,0 +1,39 @@
+# Referencias externas
+/referencias/
+
+# Artefactos pesados: corpus, cachés, checkpoints y exportaciones
+/checkpoints/
+/exports/
+/datasets/raw/
+/datasets/processed/
+/datasets/shards/
+/datasets/cache/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+*.bin
+*.parquet
+*.arrow
+*.tar.gz
+*.zst
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Python y pruebas
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Sistema y editores locales
+.DS_Store
+.obsidian/

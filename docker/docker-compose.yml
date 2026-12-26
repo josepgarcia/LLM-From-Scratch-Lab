@@ -1,0 +1,36 @@
+services:
+  cpu:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.cpu
+    image: llm-scratch-lab:cpu
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+    stdin_open: true
+    tty: true
+    command: /bin/bash
+
+  spark:
+    profiles: ["spark"]
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.spark
+    image: llm-scratch-lab:spark
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+    ipc: host
+    ulimits:
+      memlock: -1
+      stack: 67108864
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    stdin_open: true
+    tty: true
+    command: /bin/bash

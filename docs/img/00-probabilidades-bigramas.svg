@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="316" viewBox="0 0 780 316"
+     role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Probabilidades del siguiente token en las cuatro frases</title>
+  <desc id="descripcion">Las cuatro frases empiezan por el. Tres continúan con gato y una con perro. Después de gato, dos continúan con duerme y una con juega. Después de perro, la única continuación es duerme. Cada fracción se calcula desde el token del que sale la flecha.</desc>
+  <defs>
+    <marker id="flecha" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#32617a"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #082b4c; }
+      .columna { font-size: 19px; font-weight: 600; }
+      .token { font-size: 24px; font-weight: bold; }
+      .fraccion { font-size: 22px; font-weight: bold; fill: #006963; }
+      .nodo { fill: #f3f7fa; stroke: #8ba7ba; stroke-width: 1.5; }
+      .rama { fill: none; stroke: #32617a; stroke-width: 2; marker-end: url(#flecha); }
+    </style>
+  </defs>
+  <rect width="780" height="316" rx="14" fill="#fff"/>
+  <text class="columna" x="92" y="34">Primer token</text>
+  <text class="columna" x="382" y="34">Segundo token</text>
+  <text class="columna" x="676" y="34">Tercer token</text>
+  <path d="M24 50 H756" stroke="#d8e3ea"/>
+
+  <!-- Cada flecha representa una continuación del token de origen. -->
+  <path class="rama" d="M156 188 H194 V128 H307"/>
+  <path class="rama" d="M156 188 H194 V268 H307"/>
+  <path class="rama" d="M454 128 H492 V88 H595"/>
+  <path class="rama" d="M454 128 H492 V168 H595"/>
+  <path class="rama" d="M454 268 H595"/>
+  <g class="fraccion">
+    <text x="250" y="117">3/4</text>
+    <text x="250" y="257">1/4</text>
+    <text x="543" y="77">2/3</text>
+    <text x="543" y="157">1/3</text>
+    <text x="543" y="257">1/1</text>
+  </g>
+
+  <rect x="28" y="149" width="128" height="78" rx="10" fill="#082b4c"/>
+  <text class="token" x="92" y="182" style="fill:white">el</text>
+  <text x="92" y="209" font-size="18" style="fill:white">4 frases</text>
+  <rect x="310" y="100" width="144" height="56" rx="10" fill="#ddf5f1" stroke="#007b74" stroke-width="2"/>
+  <rect class="nodo" x="310" y="240" width="144" height="56" rx="10"/>
+  <rect class="nodo" x="598" y="60" width="156" height="56" rx="10"/>
+  <rect class="nodo" x="598" y="140" width="156" height="56" rx="10"/>
+  <rect class="nodo" x="598" y="240" width="156" height="56" rx="10"/>
+  <g class="token">
+    <text x="382" y="136">gato</text>
+    <text x="382" y="276">perro</text>
+    <text x="676" y="96">duerme</text>
+    <text x="676" y="176">juega</text>
+    <text x="676" y="276">duerme</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="342" viewBox="0 0 780 342"
+     role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Cuatro microlotes para una actualización</title>
+  <desc id="descripcion">Con ocho secuencias de 512 tokens, cada microlote aporta 4096 tokens. Se acumulan cuatro gradientes con los pesos fijos, se recorta la norma y se aplica AdamW una vez.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#32617a"/>
+    </marker>
+  </defs>
+  <rect width="780" height="342" rx="14" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="390" y="32" font-size="22" fill="#082b4c" font-weight="bold">Mismos pesos durante los cuatro microlotes</text>
+    <rect x="24" y="55" width="174" height="79" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="111" y="85" font-size="20" fill="#082b4c" font-weight="bold">Microlote 1</text>
+    <text x="111" y="114" font-size="19" fill="#32617a">8 × 512 tokens</text>
+    <path d="M111 135 V171" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="210" y="55" width="174" height="79" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="297" y="85" font-size="20" fill="#082b4c" font-weight="bold">Microlote 2</text>
+    <text x="297" y="114" font-size="19" fill="#32617a">8 × 512 tokens</text>
+    <path d="M297 135 V171" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="396" y="55" width="174" height="79" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="483" y="85" font-size="20" fill="#082b4c" font-weight="bold">Microlote 3</text>
+    <text x="483" y="114" font-size="19" fill="#32617a">8 × 512 tokens</text>
+    <path d="M483 135 V171" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="582" y="55" width="174" height="79" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="669" y="85" font-size="20" fill="#082b4c" font-weight="bold">Microlote 4</text>
+    <text x="669" y="114" font-size="19" fill="#32617a">8 × 512 tokens</text>
+    <path d="M669 135 V171" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="24" y="174" width="732" height="59" rx="9" fill="#ddf5f1" stroke="#006963" stroke-width="1.5"/>
+    <text x="390" y="211" font-size="20" fill="#006963" font-weight="bold">Dividir cada pérdida entre 4 y acumular los gradientes</text>
+    <path d="M142 234 V268" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="24" y="270" width="237" height="53" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="142.5" y="303.3" font-size="20" fill="#082b4c" font-weight="bold">Recortar la norma</text>
+    <path d="M261 296 H302" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="305" y="270" width="170" height="53" rx="9" fill="#082b4c" stroke="#082b4c" stroke-width="1.5"/>
+    <text x="390" y="303.64" font-size="21" fill="#ffffff" font-weight="bold">AdamW</text>
+    <path d="M475 296 H517" stroke="#32617a" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="520" y="270" width="236" height="53" rx="9" fill="#f3f7fa" stroke="#8ba7ba" stroke-width="1.5"/>
+    <text x="638" y="303.3" font-size="20" fill="#082b4c" font-weight="bold">Limpiar gradientes</text>
+  </g>
+</svg>
